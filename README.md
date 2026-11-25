@@ -4,7 +4,7 @@ LeetCode
 
 ### LeetCode Algorithm
 
-Problems solved: **116**
+Problems solved: **117**
 
 | # | Title | Solution | Difficulty |
 |---| ----- | -------- | ---------- |
@@ -32,6 +32,7 @@ Problems solved: **116**
 |39|[Combination Sum](https://leetcode.com/problems/combination-sum) | [GO](./algorithms/golang/combinationSum/CombinationSum.go)|Medium|
 |40|[Combination Sum II](https://leetcode.com/problems/combination-sum-ii) | [GO](./algorithms/golang/combinationSumIi/CombinationSumIi.go)|Medium|
 |42|[Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water) | [GO](./algorithms/golang/trappingRainWater/TrappingRainWater.go)|Hard|
+|45|*[Jump Game II](https://leetcode.com/problems/jump-game-ii) | [GO](./algorithms/golang/jumpGameIi/JumpGameIi.go)|Medium|
 |46|[Permutations](https://leetcode.com/problems/permutations) | [GO](./algorithms/golang/permutations/Permutations.go)|Medium|
 |49|[Group Anagrams](https://leetcode.com/problems/group-anagrams) | [GO](./algorithms/golang/groupAnagrams/GroupAnagrams.go)|Medium|
 |51|*[N-Queens](https://leetcode.com/problems/n-queens) | [GO](./algorithms/golang/nQueens/NQueens.go)|Hard|
